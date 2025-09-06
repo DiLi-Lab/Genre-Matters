@@ -22,6 +22,11 @@ Run the analysis script:
 Rscript src/analyses.R
 ```
 
+To run the BoxCox analysis, run:
+```bash
+Rscript src/boxcox_analysis.R 
+```
+
 
 ## Citation
 
